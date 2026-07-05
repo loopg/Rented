@@ -33,7 +33,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
-    console.error("[Rented] Root error boundary:", error);
+    console.error("[Sangvastu] Root error boundary:", error);
   }, [error]);
 
   return (

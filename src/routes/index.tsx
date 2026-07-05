@@ -18,7 +18,7 @@ export const Route = createFileRoute("/")(  {
   component: RentedLanding,
   head: () => ({
     meta: [
-      { title: "Rented — Don't Buy It. Rent It." },
+      { title: "Sangvastu — Don't Buy It. Rent It." },
       { name: "description", content: "Hyper-local peer-to-peer rentals in Prayagraj. Turn unused items into income, access what you need without buying it. Safe, verified, sustainable." },
     ],
   }),
@@ -190,7 +190,7 @@ function SignInModal({ open, onClose }: { open: boolean; onClose: () => void }) 
             <div className="w-8 h-8 rounded-xl grid place-items-center" style={{ background: "var(--gradient-primary)" }}>
               <Leaf className="w-4 h-4 text-white" />
             </div>
-            <span className="font-display text-xl">Rented</span>
+            <span className="font-display text-xl">Sangvastu</span>
           </div>
           <button onClick={onClose} className="w-8 h-8 rounded-full grid place-items-center hover:bg-gray-100 transition"><X className="w-4 h-4" /></button>
         </div>
@@ -200,7 +200,7 @@ function SignInModal({ open, onClose }: { open: boolean; onClose: () => void }) 
             <div className="w-16 h-16 rounded-full bg-green-50 grid place-items-center mx-auto mb-4">
               <CheckCircle2 className="w-8 h-8 text-green-500" />
             </div>
-            <h3 className="font-display text-2xl mb-2">Welcome to Rented!</h3>
+            <h3 className="font-display text-2xl mb-2">Welcome to Sangvastu!</h3>
             <p className="text-muted-foreground text-sm mb-6">You're now part of Prayagraj's rental community.</p>
             <Button className="rounded-full px-8 text-white w-full" style={{ background: "var(--gradient-primary)" }} onClick={onClose}>
               Start Exploring
@@ -354,7 +354,7 @@ function ListItemModal({ open, onClose, onSignIn }: { open: boolean; onClose: ()
             </div>
             <div className="glass-card rounded-2xl p-4 space-y-2">
               <p className="text-xs font-semibold text-primary">How deposits work</p>
-              <p className="text-xs text-muted-foreground">The deposit is locked in the renter's UPI account — it never leaves their bank until the item is safely returned. Rented charges 15% platform fee on the rental price only.</p>
+              <p className="text-xs text-muted-foreground">The deposit is locked in the renter's UPI account — it never leaves their bank until the item is safely returned. Sangvastu charges 15% platform fee on the rental price only.</p>
             </div>
             {form.price && (
               <div className="rounded-2xl bg-primary/5 p-4 text-sm space-y-1">
@@ -522,7 +522,7 @@ function Nav({ onSignIn, onBrowse, onListItem }: { onSignIn: () => void; onBrows
             <div className="w-8 h-8 rounded-xl grid place-items-center shrink-0" style={{ background: "var(--gradient-primary)" }}>
               <Leaf className="w-4 h-4 text-white" strokeWidth={2.5} />
             </div>
-            <span className="font-display text-2xl">Rented</span>
+            <span className="font-display text-2xl">Sangvastu</span>
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
             {links.map(([l, h]) => (
@@ -804,13 +804,13 @@ function Why() {
     <section className="py-24 sm:py-32 bg-background">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 grid lg:grid-cols-2 gap-14 items-center">
         <div>
-          <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 text-primary px-3 py-1 text-xs font-medium mb-4 uppercase tracking-wider">Why Rented</div>
+          <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 text-primary px-3 py-1 text-xs font-medium mb-4 uppercase tracking-wider">Why Sangvastu</div>
           <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight mb-6">
             India already has a <span className="gradient-text italic">borrowing culture.</span>
           </h2>
           <p className="text-muted-foreground text-lg mb-6">
             Neighbors borrow tools. Friends share books. Cousins exchange wedding outfits.
-            Rented simply digitizes this behavior — and adds the safety net that makes it work at scale.
+            Sangvastu simply digitizes this behavior — and adds the safety net that makes it work at scale.
           </p>
           <div className="grid sm:grid-cols-2 gap-2">
             {items.map(i => (
@@ -843,7 +843,7 @@ function Why() {
                 <div className="font-display text-2xl">Locked via UPI</div>
               </div>
             </div>
-            <p className="font-display text-3xl">That's the power of <span className="gradient-text italic">Rented.</span></p>
+            <p className="font-display text-3xl">That's the power of <span className="gradient-text italic">Sangvastu.</span></p>
           </div>
         </div>
       </div>
@@ -1075,7 +1075,7 @@ function Vision() {
   const rows = [
     { brand: "Uber", line: "People don't need to own cars." },
     { brand: "Airbnb", line: "People don't need vacation homes." },
-    { brand: "Rented", line: "People don't need to buy what they occasionally use.", highlight: true },
+    { brand: "Sangvastu", line: "People don't need to buy what they occasionally use.", highlight: true },
   ];
   return (
     <section id="vision" className="py-24 sm:py-32" style={{ background: "linear-gradient(180deg, oklch(0.99 0.005 150), oklch(0.94 0.05 145 / 0.4))" }}>
@@ -1163,7 +1163,7 @@ function Location() {
             Starting in <span className="gradient-text italic">Prayagraj.</span>
           </h2>
           <p className="text-muted-foreground text-lg mb-6">
-            Rented is launching as a hyper-local platform beginning in Prayagraj, Uttar Pradesh — with plans to expand city by city across India.
+            Sangvastu is launching as a hyper-local platform beginning in Prayagraj, Uttar Pradesh — with plans to expand city by city across India.
           </p>
           <div className="space-y-3">
             {["Civil Lines", "George Town", "Allahpur", "Naini", "Jhusi", "Phulpur"].map(area => (
@@ -1263,7 +1263,7 @@ function Footer({ onSignIn }: { onSignIn: () => void }) {
             <div className="w-8 h-8 rounded-xl grid place-items-center" style={{ background: "var(--gradient-primary)" }}>
               <Leaf className="w-4 h-4 text-white" />
             </div>
-            <span className="font-display text-2xl">Rented</span>
+            <span className="font-display text-2xl">Sangvastu</span>
           </div>
           <div className="font-display text-2xl mb-2">Don't Buy It. <span className="gradient-text italic">Rent It.</span></div>
           <div className="text-sm text-muted-foreground">Prayagraj, Uttar Pradesh, India</div>
@@ -1294,7 +1294,7 @@ function Footer({ onSignIn }: { onSignIn: () => void }) {
         </div>
       </div>
       <div className="border-t border-border py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Rented. Built for a circular India. 🌿
+        © {new Date().getFullYear()} Sangvastu. Built for a circular India. 🌿
       </div>
     </footer>
   );
